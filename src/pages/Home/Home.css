@@ -1,0 +1,83 @@
+.hero{
+    position: relative;
+    
+    
+}
+.banner{
+    width: 100%;
+    mask-image: linear-gradient((to right, transparent,black 75%));
+    -weblit-mask-image: linear-gradient((to right, transparent,black 75%));
+}
+.hero-caption {
+  position: absolute;
+  bottom:20%;   
+  width:100%;      
+  color: white;     
+  padding-left:6%;
+  transform: translateY(-30%);
+}
+
+.caption {
+  position: absolute;   
+  left:-70px;            
+  bottom:10%;        
+  width:50%;
+  margin-bottom: 0;     
+  height: auto;         
+}
+
+
+.hero-caption p {
+  max-width: 600px;
+  font-size:17px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.hero-caption p{
+    max-width: 700px;
+    margin:20px;
+}
+.hero-btn{
+    display: flex;
+    gap: 10px;
+    margin-bottom:50px;
+}
+.btn {
+  display:inline-flex;
+  align-items:center;   
+  gap: 8px;              
+  padding: 8px 20px;
+  color:black;
+  border: none;
+  outline:0;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+   position: relative;
+    z-index: 10; 
+}
+
+.btn img {
+  width: 20px;   /* chhota size */
+  height: 20px;
+}
+
+.hero-btn .btn.dark-btn{
+    color: #fff;
+    background: #6d6d6eb3;
+}
+
+.btn:hover {
+    background-color: #ffffffbf !important;
+}
+
+.btn.dark-btn:hover {
+    background-color: #6d6d6e66 !important;
+}
+.more-cards{
+    padding-right:6%;
+}
